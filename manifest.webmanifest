@@ -1,0 +1,17 @@
+{
+  "name": "KILern – Künstliche Intelligenz & Fehlermatrix",
+  "short_name": "KILern",
+  "description": "Lern-App Künstliche Intelligenz und Maschinelles Lernen: Begriffe, Phasen, Klassifikation, Fehlermatrix – mit Formel-Trainer und Rechenaufgaben.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e0f1f",
+  "theme_color": "#0e0f1f",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
